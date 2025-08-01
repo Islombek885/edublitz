@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "999540673789",
+    "firebase_url": "https://monsz6example-default-rtdb.firebaseio.com",
+    "project_id": "monsz6example",
+    "storage_bucket": "monsz6example.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999540673789:android:6d24bcdbf0a96ca6fc8294",
+        "android_client_info": {
+          "package_name": "com.example.monz6example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEsRbV2fRUnAQU8ifbBLOSJbEshk2rN-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
